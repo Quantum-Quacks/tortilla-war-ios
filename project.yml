@@ -1,0 +1,60 @@
+name: TortillaWar
+options:
+  bundleIdPrefix: es.quantumquacks
+  deploymentTarget:
+    iOS: "16.0"
+  defaultConfig: Debug
+  xcodeVersion: "16.0"
+  developmentLanguage: es
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    SUPPORTS_MACCATALYST: NO
+    DEVELOPMENT_TEAM: D3A6N72LNC
+    CODE_SIGN_STYLE: Automatic
+
+targets:
+  TortillaWar:
+    type: application
+    platform: iOS
+    sources:
+      - TortillaWar
+    info:
+      path: TortillaWar/Info.plist
+      properties:
+        CFBundleDisplayName: "Tortilla War"
+        CFBundleDevelopmentRegion: es
+        ITSAppUsesNonExemptEncryption: false
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: true
+          UISceneConfigurations: {}
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: es.quantumquacks.tortillawar
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        ENABLE_PREVIEWS: YES
+
+schemes:
+  TortillaWar:
+    build:
+      targets:
+        TortillaWar: all
+    run:
+      config: Debug
+    profile:
+      config: Release
+    analyze:
+      config: Debug
+    archive:
+      config: Release

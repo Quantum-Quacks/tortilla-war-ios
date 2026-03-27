@@ -1,0 +1,22 @@
+# Xcode generated (usamos XcodeGen)
+xcuserdata/
+*.xcscmblueprint
+DerivedData/
+*.xcuserstate
+
+# Build
+build/
+*.ipa
+*.xcarchive
+
+# Credentials
+.env
+*.p8
+*.p12
+*.mobileprovision
+
+# macOS
+.DS_Store
+
+# SPM
+.build/

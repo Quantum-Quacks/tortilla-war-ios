@@ -1,0 +1,415 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		13EE906AC5CB7CCCA4DFAD0E /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFF1885F3F4CBA35654A1F0F /* Config.swift */; };
+		1C370A6EE34AB01472D01039 /* VoteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C8E93B50D3BA90B1D641B6E /* VoteView.swift */; };
+		3168B514E330DF26F6C0D71D /* AppSpacing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D4329AEE54612230201EEBE /* AppSpacing.swift */; };
+		527395770A54FF48C729DC69 /* PhoenixSocketManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9042038905C5B263DA3D220 /* PhoenixSocketManager.swift */; };
+		63B996AB098FCD5A905C644C /* TortillaWarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0EE359676583EDB1386470E /* TortillaWarApp.swift */; };
+		E517C13F5AB1F02C730298BC /* VoteViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0F753EEE204ED171AD13834 /* VoteViewModel.swift */; };
+		E6B1ECAA52B3DDE6EEFDBD90 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20947420607D6D2232E1D1AC /* AppColors.swift */; };
+		FEDEEE3ADEACF1F2654D9527 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AF8C39AEDE63CD11F80A16AD /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0C8E93B50D3BA90B1D641B6E /* VoteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoteView.swift; sourceTree = "<group>"; };
+		20947420607D6D2232E1D1AC /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
+		4FAB05F3617993E882CD81FE /* TortillaWar.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TortillaWar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5D4329AEE54612230201EEBE /* AppSpacing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSpacing.swift; sourceTree = "<group>"; };
+		77A51DF847FD6A4B6403742A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A0F753EEE204ED171AD13834 /* VoteViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoteViewModel.swift; sourceTree = "<group>"; };
+		AF8C39AEDE63CD11F80A16AD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DFF1885F3F4CBA35654A1F0F /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
+		E0EE359676583EDB1386470E /* TortillaWarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TortillaWarApp.swift; sourceTree = "<group>"; };
+		E9042038905C5B263DA3D220 /* PhoenixSocketManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoenixSocketManager.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0383E41076268D2C41E26D93 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				20947420607D6D2232E1D1AC /* AppColors.swift */,
+				5D4329AEE54612230201EEBE /* AppSpacing.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		1FB47A13BB4B4EECD465A60E /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				E9042038905C5B263DA3D220 /* PhoenixSocketManager.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		5EB4388918A0A539B66F050B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				0C8E93B50D3BA90B1D641B6E /* VoteView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7109BAA4D71862A4828E70ED /* App */ = {
+			isa = PBXGroup;
+			children = (
+				E0EE359676583EDB1386470E /* TortillaWarApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		752B631F13DDDCD65ADD7074 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				DFF1885F3F4CBA35654A1F0F /* Config.swift */,
+				0383E41076268D2C41E26D93 /* Theme */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		9FBC9E6F7F924CEA97B01163 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4FAB05F3617993E882CD81FE /* TortillaWar.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A933DA12CEE1B70809EB7764 /* Vote */ = {
+			isa = PBXGroup;
+			children = (
+				B3198374BDAB58F9A1F76069 /* ViewModels */,
+				5EB4388918A0A539B66F050B /* Views */,
+			);
+			path = Vote;
+			sourceTree = "<group>";
+		};
+		AA097AC6B523FB21A87B83DA /* TortillaWar */ = {
+			isa = PBXGroup;
+			children = (
+				77A51DF847FD6A4B6403742A /* Info.plist */,
+				7109BAA4D71862A4828E70ED /* App */,
+				1FB47A13BB4B4EECD465A60E /* Core */,
+				CFCCDAE84779E91F0F44DC8F /* Features */,
+				F1BA35A0E0434EC4209B8C88 /* Resources */,
+				752B631F13DDDCD65ADD7074 /* Shared */,
+			);
+			path = TortillaWar;
+			sourceTree = "<group>";
+		};
+		B3198374BDAB58F9A1F76069 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A0F753EEE204ED171AD13834 /* VoteViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		CFCCDAE84779E91F0F44DC8F /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				A933DA12CEE1B70809EB7764 /* Vote */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		F1BA35A0E0434EC4209B8C88 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AF8C39AEDE63CD11F80A16AD /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		FF379B265FB254F4DC8734E6 = {
+			isa = PBXGroup;
+			children = (
+				AA097AC6B523FB21A87B83DA /* TortillaWar */,
+				9FBC9E6F7F924CEA97B01163 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9ACA5AB1B79EDFB38B189BD3 /* TortillaWar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C7581075E4735D7F7F14EB46 /* Build configuration list for PBXNativeTarget "TortillaWar" */;
+			buildPhases = (
+				90ED3FEA5E285F1291753C66 /* Sources */,
+				4250A19CB7880B75778B0233 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TortillaWar;
+			packageProductDependencies = (
+			);
+			productName = TortillaWar;
+			productReference = 4FAB05F3617993E882CD81FE /* TortillaWar.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C726F8EBBA3C5258D119A6A5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					9ACA5AB1B79EDFB38B189BD3 = {
+						DevelopmentTeam = D3A6N72LNC;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 4E73D655F53C9B45759742DE /* Build configuration list for PBXProject "TortillaWar" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = es;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				es,
+			);
+			mainGroup = FF379B265FB254F4DC8734E6;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9ACA5AB1B79EDFB38B189BD3 /* TortillaWar */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4250A19CB7880B75778B0233 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FEDEEE3ADEACF1F2654D9527 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		90ED3FEA5E285F1291753C66 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E6B1ECAA52B3DDE6EEFDBD90 /* AppColors.swift in Sources */,
+				3168B514E330DF26F6C0D71D /* AppSpacing.swift in Sources */,
+				13EE906AC5CB7CCCA4DFAD0E /* Config.swift in Sources */,
+				527395770A54FF48C729DC69 /* PhoenixSocketManager.swift in Sources */,
+				63B996AB098FCD5A905C644C /* TortillaWarApp.swift in Sources */,
+				1C370A6EE34AB01472D01039 /* VoteView.swift in Sources */,
+				E517C13F5AB1F02C730298BC /* VoteViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4B0AF2C4FD19E2B2CD6EB892 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = TortillaWar/Info.plist;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = es.quantumquacks.tortillawar;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		709898DCF4157EEAB0F0EE62 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = D3A6N72LNC;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A6F19FB1FE8A32D11E2B8CBB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = D3A6N72LNC;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		E7AE20394AF61E237AA40705 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = TortillaWar/Info.plist;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = es.quantumquacks.tortillawar;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4E73D655F53C9B45759742DE /* Build configuration list for PBXProject "TortillaWar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				709898DCF4157EEAB0F0EE62 /* Debug */,
+				A6F19FB1FE8A32D11E2B8CBB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C7581075E4735D7F7F14EB46 /* Build configuration list for PBXNativeTarget "TortillaWar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4B0AF2C4FD19E2B2CD6EB892 /* Debug */,
+				E7AE20394AF61E237AA40705 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C726F8EBBA3C5258D119A6A5 /* Project object */;
+}
